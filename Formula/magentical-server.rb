@@ -7,22 +7,22 @@
 class MagenticalServer < Formula
   desc "Daemon server and mgtl CLI for Magentical mobile AI coding control"
   homepage "https://github.com/JoeDorseyJr/magentical-releases"
-  version "0.12.0"
+  version "0.12.1"
 
   on_macos do
     url "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v#{version}/magentical-server_#{version}_darwin_all.tar.gz"
-    sha256 "42acc6baf213cba9d292bd8480c7289279899e9dd1b1eecf772c1d222466ba71"
+    sha256 "e4f63f5a9dd04a8628b7d32aba857154e09b522f7fa63eb7cb06d4c5d542d507"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v#{version}/magentical-server_#{version}_linux_arm64.tar.gz"
-      sha256 "e89b11833f24c18dfed3433d7053608cc08c8081f0e4b4a5e3dff0bca68e9cc8"
+      sha256 "323273d28d54b4f28c3a45bccf2970f20389da6d1b949ceb85f50e320c3137b3"
     end
 
     on_intel do
       url "https://github.com/JoeDorseyJr/magentical-releases/releases/download/v#{version}/magentical-server_#{version}_linux_amd64.tar.gz"
-      sha256 "947c0a2796f37e0f6339cfe80429d29631bb5fcb0c41fc266f83fb7249350a31"
+      sha256 "3b28e746d7adc72c74776db3ef2d21fb0483c523afc0fa2f1dda49c9e0354691"
     end
   end
 
